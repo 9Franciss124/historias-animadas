@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de uso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: comemoração curta, depois um convite sem pressão
+   IDEA: a praça à noite com as janelas acesas, onde os criadores se encontram
+   PICTURE: faixa de celebração no topo com o selo de compra confirmada; cartão da oferta do grupo
+   COLOUR and TYPE: mesmas cores do site (céu, noite, vermelho, amarelo); Poppins + Nunito
+   LAYOUT: coluna única, confirmação, oferta, botões sim/não */
+:root{color-scheme:light dark;--bg:light-dark(#fbf4e6,#14152b);--ink:light-dark(#241a14,#f4ede2);--soft:light-dark(#6b5a4c,#b9b2c8);
+--card:light-dark(#fffaf0,#1e2040);--line:light-dark(#ead9bd,#2e3160);--sky1:light-dark(#4a4f8a,#1b1d3a);--sky2:light-dark(#f0a070,#5a3f6a);--red:#e53935;--teal:#29b3a4;--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.price{font-family:Poppins,system-ui,sans-serif}
+h1{font-size:clamp(30px,5.5vw,46px);line-height:1.08;margin:0 0 12px;text-wrap:balance}
+h2{font-size:clamp(26px,4.4vw,38px);line-height:1.1;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 14px}
+.top{background:linear-gradient(180deg,var(--sky1),var(--sky2));color:#fff;text-align:center;padding:clamp(36px,6vw,70px) max(5vw,18px) 0}
+.ok{width:96px;height:96px;margin:0 auto 18px;border-radius:50%;background:var(--teal);display:grid;place-items:center;border:5px solid rgba(255,255,255,.5)}
+.top p{color:#fdf2e4;max-width:34em;margin-inline:auto}
+.win{display:flex;justify-content:center;gap:clamp(10px,3vw,26px);margin-top:28px;flex-wrap:wrap}
+.win span{width:clamp(46px,9vw,70px);height:clamp(60px,12vw,92px);background:#ffe9a8;border:4px solid #3a2618;border-radius:8px 8px 0 0;box-shadow:0 0 30px rgba(255,220,120,.6)}
+.ground{height:40px;background:repeating-linear-gradient(90deg,#d9cdb8 0 70px,#cbbfa8 70px 72px);border-top:4px solid #bfb29a}
+.band{padding:clamp(34px,6vw,70px) max(5vw,18px)}
+.card{max-width:660px;margin:0 auto;background:var(--card);border:3px solid var(--ink);border-radius:28px;padding:clamp(24px,5vw,44px);box-shadow:10px 10px 0 var(--sun)}
+.tag{display:inline-block;background:var(--red);color:#fff;font:700 14px Poppins;padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.list{list-style:none;padding:0;margin:16px 0 22px}
+.list li{padding:11px 0 11px 34px;border-bottom:1px dashed var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:4px;top:18px;width:16px;height:16px;border-radius:50%;background:var(--teal)}
+.price{font-size:clamp(44px,8vw,62px);font-weight:800;line-height:1;margin:6px 0 4px;white-space:nowrap;text-align:center}
+.price small{font-size:.38em;vertical-align:.9em;margin-right:4px}
+.muted{color:var(--soft);font-size:15px}
+.center{text-align:center}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:14px 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 6px 0 #9e1f1c;margin-top:18px}
+.btn:focus-visible,.no:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.no{display:block;text-align:center;margin-top:18px;color:var(--soft);font-size:15px;min-height:44px;padding-top:12px}
+.access{max-width:660px;margin:0 auto;display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:18px;background:color-mix(in srgb,var(--teal) 14%,transparent)}
+.access b{font-family:Poppins}
+footer{padding:24px max(5vw,18px);font-size:14px;color:var(--soft);text-align:center}
+
+.doc{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,60px) max(5vw,18px)}
+.doc h1{font-size:clamp(30px,5vw,42px)}.doc h2{font-size:22px;margin:30px 0 8px}.doc p,.doc li{color:var(--ink)}
+.doc li{margin-bottom:6px}.back{display:inline-block;margin-bottom:18px;color:var(--soft)}
+</style></head><body><main class="doc"><a class="back" href="/">← Voltar ao site</a>
+<h1>Termos de uso</h1><p class="muted">Última atualização: 28 de novembro de 2026</p>
+<h2>1. Sobre estes termos</h2><p>Estes termos valem para o site Histórias Animadas com IA, para o curso de mesmo nome e para o Grupo de Network vendido junto com ele. Ao comprar, você concorda com o que está escrito aqui.</p>
+<h2>2. O que é o curso</h2><p>É um curso digital com aulas em vídeo e um arquivo de prompts, que ensina a criar vídeos animados com ferramentas de inteligência artificial. O acesso é feito pela área de membros da plataforma de pagamento Kirvano, com o e-mail usado na compra.</p>
+<h2>3. Uso do conteúdo</h2><ul><li>O acesso é pessoal e intransferível.</li><li>Não é permitido copiar, revender, compartilhar logins ou publicar as aulas e o arquivo de prompts, no todo ou em parte.</li><li>Os vídeos que você criar usando o método são seus.</li></ul>
+<h2>4. Pagamento</h2><p>O pagamento é processado pela Kirvano, que cuida da cobrança, da segurança dos dados de pagamento e da liberação do acesso. Os valores são os mostrados na página de pagamento no momento da compra.</p>
+<h2>5. Garantia e direito de arrependimento</h2><p>Você pode desistir da compra em até 7 dias a partir da data do pagamento e receber 100% do valor de volta, sem precisar justificar, conforme o artigo 49 do Código de Defesa do Consumidor. O pedido é feito pela própria Kirvano ou pelo nosso suporte. Após o reembolso, o acesso ao curso e ao grupo é encerrado.</p>
+<h2>6. Resultados</h2><p>O curso ensina um processo de produção de vídeos. Não garantimos número de visualizações, seguidores, ganhos financeiros ou qualquer resultado específico, que dependem de cada pessoa, da constância e das próprias redes sociais.</p>
+<h2>7. Ferramentas de terceiros</h2><p>O método usa ferramentas de outras empresas, como serviços de inteligência artificial e de voz. Elas não fazem parte deste curso, podem ter planos pagos e podem mudar recursos, preços ou regras sem aviso. Os custos dessas ferramentas são de responsabilidade de quem as usa.</p>
+<h2>8. Grupo de Network</h2><ul><li>É um adicional opcional, oferecido no checkout. A entrada no grupo do WhatsApp é aprovada manualmente após a confirmação da compra.</li><li>Ao entrar, seu nome e seu número de telefone ficam visíveis para os outros participantes, como em qualquer grupo de WhatsApp.</li><li>Não são permitidos spam, propaganda sem autorização, ofensas, conteúdo ilegal ou compartilhamento do link de convite. Quem descumprir essas regras pode ser removido.</li></ul>
+<h2>9. Mudanças</h2><p>Podemos atualizar o conteúdo do curso e estes termos. A data da última atualização fica no topo desta página.</p>
+<h2>10. Contato</h2><p>Dúvidas, suporte e pedidos de reembolso: pelo e-mail de suporte que aparece na página de pagamento e no e-mail de confirmação da sua compra.</p>
+<h2>11. Foro</h2><p>Eventuais conflitos serão resolvidos no foro do domicílio do consumidor, como prevê o Código de Defesa do Consumidor.</p>
+</main><footer>© 2026 Histórias Animadas com IA · <a href="/termos.html">Termos de uso</a> · <a href="/privacidade.html">Política de privacidade</a></footer></body></html>
